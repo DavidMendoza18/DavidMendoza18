@@ -16,10 +16,3 @@ A Python project where I compare Minimax, Alpha-Beta Pruning, and Monte Carlo Tr
 
 ### [Popular Vote Minimizer](https://github.com/DavidMendoza18/popular-vote-minimizer)
 A C programming project that uses recursion and memoization to calculate the minimum number of popular votes needed to win an election under a simplified model.
-
-## Video Demonstration
-
-In this video, I demonstrate the three search algorithms using the Evergreen Game and compare their selected moves, execution times, and ability to find a forced checkmate.
-
-[Watch my Chess AI Project Demonstration (2:15)](https://youtu.be/Zs2G8z4zVaU)
-
