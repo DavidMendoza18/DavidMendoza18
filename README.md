@@ -13,6 +13,3 @@ Feel free to explore my projects below or connect with me on [LinkedIn](https://
 
 ### [Chess AI](https://github.com/DavidMendoza18/Chess-AI-minimax-mcts-)
 A Python project where I compare Minimax, Alpha-Beta Pruning, and Monte Carlo Tree Search using 20 different chess positions.
-
-### [Popular Vote Minimizer](https://github.com/DavidMendoza18/popular-vote-minimizer)
-A C programming project that uses recursion and memoization to calculate the minimum number of popular votes needed to win an election under a simplified model.
